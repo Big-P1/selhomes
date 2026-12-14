@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with blocking public access to testing files.
+# Human contribution (as reported): Established testing isolation and confidentiality requirements.
+# Never serve this folder over the web.
+Require all denied

@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with preventing unauthorized direct access to template files.
+# Human contribution (as reported): Established application security and internal file protection requirements.
+# Never serve this folder over the web.
+Require all denied

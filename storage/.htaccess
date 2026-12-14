@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with private storage protection and access restrictions.
+# Human contribution (as reported): Established confidentiality requirements for stored files and sensitive information.
+# Never serve this folder over the web.
+Require all denied

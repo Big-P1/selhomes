@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with root directory access restrictions to improve application security.
+# Human contribution (as reported): Established hosting security and authorized access requirements.
+# If the whole project is accidentally uploaded to public_html, block everything except public/.
+Require all denied

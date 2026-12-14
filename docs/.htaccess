@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with restricting access to internal documentation.
+# Human contribution (as reported): Defined which project documentation should remain private.
+# Never serve this folder over the web.
+Require all denied

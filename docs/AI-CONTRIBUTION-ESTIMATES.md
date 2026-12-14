@@ -1,0 +1,193 @@
+# Supplied contribution assessment (unverified)
+
+The following is the supplied assessment, not an independent authorship audit. It includes declarations for JSON and binary assets, which are unchanged. Human requirements and design decisions are not necessarily independently authored code. The rounded figures acknowledging AI assistance require correction or confirmation before submission. Existing runtime settings and original documentation body were not changed.
+
+## **1. Frontend and public website**
+
+| File                   | AI % | Human % | AI-assisted sections and why and implications                                                                                             | Human-owned sections and why                                                                                                         |
+| ---------------------- | ---- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `public/index.php`     | 5%   | 95%     | Assisted with PHP conversion and dynamic property retrieval to support database integration. Displayed information requires verification. | Original homepage, hero section, navigation, featured properties and visual arrangement reflecting the intended customer experience. |
+| `public/buy.php`       | 15%  | 85%     | Assisted with database queries and dynamic filtering to improve property searches. Filtering accuracy requires testing.                   | Original property catalogue, categories, search requirements and filtering concept based on customer needs.                          |
+| `public/property.php`  | 15%  | 85%     | Assisted with dynamic property retrieval, gallery integration and enquiry processing.                                                     | Original property details layout, gallery presentation and customer interaction design.                                              |
+| `public/sell.php`      | 15%  | 85%     | Assisted with form processing, validation and secure image uploads to improve reliability.                                                | Original seller questionnaire, required property information and submission journey based on business needs.                         |
+| `public/contact.php`   | 25%  | 75%     | Assisted with retrieving configurable contact information to simplify maintenance.                                                        | Business contact information, communication channels and customer contact requirements.                                              |
+| `public/mortgage.php`  | 5%   | 95%     | Assisted with implementing the PHP placeholder structure.                                                                                 | Original mortgage service concept and decision to introduce the functionality later.                                                 |
+| `public/saved.php`     | 15%  | 85%     | Assisted with session management and security protection for saved properties.                                                            | Original saved-properties concept, functionality requirements and customer interaction design.                                       |
+| `public/css/style.css` | 0%\* | 100%\*  | Minor styling assistance was previously identified.                                                                                       | Original colours, typography, responsive layouts, spacing and visual identity.                                                       |
+| `public/css/admin.css` | 35%  | 65%     | Assisted with dashboard styling and responsive components to maintain consistency across devices.                                         | Dashboard appearance requirements, existing brand identity and administrative interface preferences.                                 |
+| `public/js/main.js`    | 15%  | 85%     | Assisted with restructuring JavaScript for compatibility with server-rendered pages.                                                      | Original gallery, navigation, search and questionnaire interaction concepts.                                                         |
+| `public/js/admin.js`   | 45%  | 55%     | Assisted with confirmation prompts to prevent accidental destructive actions.                                                             | Administrative workflow requirements and decisions concerning actions requiring confirmation.                                        |
+
+## **2. Backend and application logic**
+
+| File                 | AI % | Human % | AI-assisted sections and why and implications                                                                               | Human-owned sections and why                                                                 |
+| -------------------- | ---- | ------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `app/audit.php`      | 45%  | 55%     | Assisted with activity logging and security event tracking. Log accuracy requires verification.                             | Defined staff accountability requirements and activities requiring monitoring.               |
+| `app/auth.php`       | 45%  | 55%     | Assisted with authentication, password handling, session management and access control. Security testing remains necessary. | Defined staff roles, account restrictions and authentication requirements.                   |
+| `app/bootstrap.php`  | 45%  | 55%     | Assisted with application initialization, dependency loading and security headers.                                          | Established application structure and technology requirements.                               |
+| `app/config.php`     | 35%  | 65%     | Assisted with configuration loading and environment validation to improve portability.                                      | Established hosting requirements and business configuration decisions.                       |
+| `app/csrf.php`       | 45%  | 55%     | Assisted with security token generation and verification to protect form submissions.                                       | Defined form security requirements and the need to prevent unauthorized requests.            |
+| `app/db.php`         | 45%  | 55%     | Assisted with PDO connections, prepared statements and database error handling.                                             | Selected PHP and MySQL as the project technologies and established database requirements.    |
+| `app/errors.php`     | 45%  | 55%     | Assisted with error handling, private logging and safe public messages.                                                     | Defined requirements for protecting confidential information during application failures.    |
+| `app/images.php`     | 35%  | 65%     | Assisted with image validation, compression, watermarking and secure storage.                                               | Established property photography requirements, image presentation and watermark preferences. |
+| `app/inquiries.php`  | 35%  | 65%     | Assisted with enquiry processing, assignment and database operations.                                                       | Defined buyer and seller workflows, enquiry requirements and intended business processes.    |
+| `app/mail.php`       | 45%  | 55%     | Assisted with notification queues, email delivery and retry mechanisms. Delivery reliability requires testing.              | Established communication requirements and intended notification recipients.                 |
+| `app/payments.php`   | 45%  | 55%     | Assisted with Paystack integration and transaction verification. Financial processing requires thorough testing.            | Defined the payment scope and decision to restrict online payments to listing service fees.  |
+| `app/properties.php` | 35%  | 65%     | Assisted with database queries, listing management and filtering logic.                                                     | Established property categories, publication requirements and required listing information.  |
+| `app/settings.php`   | 35%  | 65%     | Assisted with settings management and validation.                                                                           | Determined configurable business information and operational requirements.                   |
+| `app/throttle.php`   | 45%  | 55%     | Assisted with rate limiting to reduce repeated malicious requests.                                                          | Established security and abuse-prevention requirements.                                      |
+| `app/validation.php` | 35%  | 65%     | Assisted with reusable server-side validation functions.                                                                    | Defined mandatory fields, acceptable information and business validation requirements.       |
+| `app/view.php`       | 35%  | 65%     | Assisted with rendering helpers, output escaping and URL handling.                                                          | Established presentation requirements and information display conventions.                   |
+| `config.example.php` | 35%  | 65%     | Assisted with configuration templates and environment variables.                                                            | Defined hosting, database and business configuration requirements.                           |
+
+## **3. Admin dashboard**
+
+All files in this section are located within `public/admin/`.
+
+| File                        | AI % | Human % | AI-assisted sections and why and implications                                                       | Human-owned sections and why                                                             |
+| --------------------------- | ---- | ------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `admin/index.php`           | 35%  | 65%     | Assisted with dynamic dashboard statistics and notifications.                                       | Defined dashboard objectives, information priorities and staff monitoring requirements.  |
+| `admin/activity.php`        | 45%  | 55%     | Assisted with audit log retrieval and restricted access.                                            | Established staff accountability and administrative monitoring requirements.             |
+| `admin/buyer-inquiries.php` | 35%  | 65%     | Assisted with search, pagination and enquiry retrieval.                                             | Defined buyer enquiry management requirements and information needed by staff.           |
+| `admin/buyer-inquiry.php`   | 35%  | 65%     | Assisted with individual enquiry processing and workflow controls.                                  | Established customer information requirements and follow-up procedures.                  |
+| `admin/media.php`           | 35%  | 65%     | Assisted with secure image management and permission checks.                                        | Defined property photography standards and media management requirements.                |
+| `admin/payments.php`        | 45%  | 55%     | Assisted with retrieving verified payment records and displaying transactions.                      | Established listing-fee policies and payment monitoring requirements.                    |
+| `admin/properties.php`      | 35%  | 65%     | Assisted with property management queries and publication controls.                                 | Defined listing management procedures, property categories and publication requirements. |
+| `admin/property-edit.php`   | 35%  | 65%     | Assisted with editing functionality, validation, image management and concurrent-update protection. | Established property fields, verification requirements and publication decisions.        |
+| `admin/seller-request.php`  | 35%  | 65%     | Assisted with seller request processing and conversion into draft listings.                         | Defined seller approval procedures and the listing creation workflow.                    |
+| `admin/seller-requests.php` | 35%  | 65%     | Assisted with request retrieval, filtering and pagination.                                          | Established seller management requirements and administrative priorities.                |
+| `admin/settings.php`        | 35%  | 65%     | Assisted with secure configuration updates and password verification.                               | Determined business information and administrative responsibilities.                     |
+| `admin/staff.php`           | 35%  | 65%     | Assisted with staff invitations, role management and account restrictions.                          | Established staff hierarchy, responsibilities, roles and permissions.                    |
+
+## **4. Authentication, payments and supporting pages**
+
+| File                          | AI % | Human % | AI-assisted sections and why and implications                                                    | Human-owned sections and why                                                                         |
+| ----------------------------- | ---- | ------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| `public/activate.php`         | 45%  | 55%     | Assisted with account activation and secure token handling to prevent unauthorized registration. | Established staff invitation and account activation requirements.                                    |
+| `public/login.php`            | 45%  | 55%     | Assisted with login verification, rate limiting and session protection.                          | Defined staff-only login requirements and account access restrictions.                               |
+| `public/logout.php`           | 45%  | 55%     | Assisted with secure session termination and CSRF protection.                                    | Established logout functionality and account security requirements.                                  |
+| `public/forgot.php`           | 45%  | 55%     | Assisted with password recovery mechanisms and account privacy protection.                       | Defined password recovery requirements and the intended staff experience.                            |
+| `public/reset.php`            | 45%  | 55%     | Assisted with password reset tokens and session invalidation.                                    | Established account recovery policies and password management requirements.                          |
+| `public/pay.php`              | 45%  | 55%     | Assisted with payment initialization and request verification.                                   | Established listing service fee requirements and payment scope.                                      |
+| `public/payment-callback.php` | 45%  | 55%     | Assisted with server-side payment verification to reduce fraudulent confirmations.               | Defined payment confirmation requirements and expected transaction outcomes.                         |
+| `public/paystack-webhook.php` | 45%  | 55%     | Assisted with webhook authentication and transaction processing.                                 | Selected Paystack as the payment provider and established payment limitations.                       |
+| `public/image.php`            | 45%  | 55%     | Assisted with secure image delivery and access restrictions.                                     | Defined public and private image visibility requirements.                                            |
+| `public/health.php`           | 45%  | 55%     | Assisted with application availability monitoring.                                               | Established system reliability and availability requirements.                                        |
+| `public/thanks.php`           | 25%  | 75%     | Assisted with dynamic confirmation messages and payment links.                                   | Established the customer confirmation experience and subsequent business workflow.                   |
+| `public/privacy.php`          | 35%  | 65%     | Assisted with drafting and organizing the privacy notice. Legal review remains necessary.        | Defined business data collection practices and customer privacy requirements.                        |
+| `public/terms.php`            | 35%  | 65%     | Assisted with drafting and structuring website terms. Legal review remains necessary.            | Established business policies, service limitations and customer responsibilities.                    |
+| `public/sitemap.php`          | 45%  | 55%     | Assisted with dynamic XML sitemap generation to support search engine indexing.                  | Established the public website structure and page visibility requirements.                           |
+| `public/robots.txt`           | 35%  | 65%     | Assisted with search engine crawling instructions.                                               | Determined which website sections should be publicly accessible or restricted.                       |
+| `public/ai-declaration.php`   | 35%  | 65%     | Assisted with implementing and formatting the AI disclosure page.                                | Established academic disclosure requirements and responsibility for confirming actual contributions. |
+
+## **5. Database files**
+
+| File                                  | AI % | Human % | AI-assisted sections and why and implications                                                           | Human-owned sections and why                                                                        |
+| ------------------------------------- | ---- | ------- | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `database/schema.sql`                 | 35%  | 65%     | Assisted with SQL table creation, constraints, relationships and indexes to improve database integrity. | Identified business entities, required information, property attributes and database requirements.  |
+| `migrations/001_initial_schema.sql`   | 35%  | 65%     | Assisted with implementing the initial database migration to support consistent installation.           | Established original database requirements and business entities.                                   |
+| `migrations/002_more_communities.sql` | 5%   | 95%     | Assisted with formatting SQL insertion statements.                                                      | Provided actual community names and relevant geographical information based on business operations. |
+| `listings/listings.json`              | 0%\* | 100%\*  | Minor assistance with JSON formatting was previously identified.                                        | Supplied authentic property descriptions, prices, locations and features from SELHOMES.             |
+| `listings/README.md`                  | 15%  | 85%     | Assisted with organizing documentation for the property import process.                                 | Identified and sourced authentic property content and established listing information requirements. |
+
+## **6. Website templates**
+
+| File                             | AI % | Human % | AI-assisted sections and why and implications                                             | Human-owned sections and why                                                           |
+| -------------------------------- | ---- | ------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `templates/header.php`           | 5%   | 95%     | Assisted with PHP template conversion and dynamic navigation.                             | Original navigation structure, branding, header design and visual presentation.        |
+| `templates/footer.php`           | 5%   | 95%     | Assisted with reusable PHP structure and dynamic contact information.                     | Original footer layout, branding and business information requirements.                |
+| `templates/property-card.php`    | 15%  | 85%     | Assisted with dynamic property rendering and secure saving functionality.                 | Original property card design, information hierarchy and presentation requirements.    |
+| `templates/admin-header.php`     | 35%  | 65%     | Assisted with role-based navigation and reusable dashboard structure.                     | Established administrative sections, navigation requirements and branding preferences. |
+| `templates/admin-footer.php`     | 35%  | 65%     | Assisted with reusable dashboard closing structures to maintain consistency.              | Established dashboard layout and visual consistency requirements.                      |
+| `templates/auth-header.php`      | 35%  | 65%     | Assisted with authentication page structure and privacy headers.                          | Defined branding and authentication presentation requirements.                         |
+| `templates/auth-footer.php`      | 35%  | 65%     | Assisted with creating a reusable authentication layout.                                  | Established visual consistency and authentication interface requirements.              |
+| `templates/ai-banner.php`        | 45%  | 55%     | Assisted with displaying contribution percentages dynamically.                            | Defined academic disclosure requirements and the information to be presented.          |
+| `templates/inquiry-workflow.php` | 35%  | 65%     | Assisted with reusable status, assignment and notes controls.                             | Established enquiry management procedures and business workflow requirements.          |
+| `templates/pagination.php`       | 45%  | 55%     | Assisted with pagination calculations and navigation links to improve record management.  | Established usability requirements for navigating and managing multiple records.       |
+| `templates/set-password.php`     | 45%  | 55%     | Assisted with password form implementation and validation.                                | Established staff password management and account security requirements.               |
+| `templates/errors/error.php`     | 35%  | 65%     | Assisted with safe error messages and reference handling to prevent information exposure. | Established error presentation and confidentiality requirements.                       |
+
+## **7. Testing and maintenance tools**
+
+| File                                  | AI % | Human % | AI-assisted sections and why and implications                                                                        | Human-owned sections and why                                                               |
+| ------------------------------------- | ---- | ------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `tests/run.php`                       | 45%  | 55%     | Assisted with automated test implementation and assertions. Automated tests may not cover every real-world scenario. | Established testing objectives, expected system behaviour and functional requirements.     |
+| `tests/config.test.example.php`       | 45%  | 55%     | Assisted with isolated testing environment configuration to protect production data.                                 | Defined testing environment requirements and the need to separate testing from production. |
+| `tests/fixtures/fake-paystack.php`    | 45%  | 55%     | Assisted with simulating Paystack API responses for transaction testing.                                             | Established expected payment behaviour and business transaction requirements.              |
+| `tests/fixtures/sample-listings.json` | 5%   | 95%     | Assisted with structuring sample property information for automated testing.                                         | Supplied sample listing content originating from the earlier website.                      |
+| `tests/README.md`                     | 35%  | 65%     | Assisted with organizing test execution instructions and technical documentation.                                    | Established testing requirements and expected application functionality.                   |
+| `tools/backup-lib.php`                | 45%  | 55%     | Assisted with reusable backup and restoration functions.                                                             | Established data protection and recovery requirements.                                     |
+| `tools/backup.php`                    | 45%  | 55%     | Assisted with automated encrypted backup implementation. Backup integrity requires verification.                     | Established backup requirements and business continuity objectives.                        |
+| `tools/create-admin.php`              | 45%  | 55%     | Assisted with secure initial administrator account creation.                                                         | Defined administrator account requirements and authorized access responsibilities.         |
+| `tools/dev-router.php`                | 45%  | 55%     | Assisted with local development routing and request handling.                                                        | Established development environment and application accessibility requirements.            |
+| `tools/import-listings.php`           | 35%  | 65%     | Assisted with automated property imports and image processing.                                                       | Supplied authentic property information and approved photographs for the website.          |
+| `tools/migrate.php`                   | 45%  | 55%     | Assisted with automated database migrations to improve installation consistency.                                     | Established database structure and application deployment requirements.                    |
+| `tools/purge.php`                     | 45%  | 55%     | Assisted with automated data retention and anonymization mechanisms.                                                 | Defined business data retention and confidentiality requirements.                          |
+| `tools/restore-test.php`              | 45%  | 55%     | Assisted with automated backup restoration testing.                                                                  | Established recovery objectives and system reliability requirements.                       |
+| `tools/retry-mail.php`                | 45%  | 55%     | Assisted with automated email delivery retries to reduce notification failures.                                      | Established communication reliability and notification requirements.                       |
+| `tools/seed-test.php`                 | 35%  | 65%     | Assisted with inserting synthetic testing data into the database.                                                    | Established sample property information requirements and relevant testing scenarios.       |
+
+## **8. Documentation**
+
+| File                     | AI % | Human % | AI-assisted sections and why and implications                                         | Human-owned sections and why                                                                           |
+| ------------------------ | ---- | ------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| `README.md`              | 25%  | 75%     | Assisted with organizing the project overview and installation instructions.          | Established project objectives, business context and intended website functionality.                   |
+| `docs/ADMIN.md`          | 35%  | 65%     | Assisted with drafting technical instructions for the staff portal.                   | Defined administrative responsibilities, staff roles and operational workflows.                        |
+| `docs/AI-DECLARATION.md` | 25%  | 75%     | Assisted with structuring and drafting the contribution declaration.                  | Supplied original project context and retained responsibility for accurately disclosing contributions. |
+| `docs/CHANGES.md`        | 5%   | 95%     | Assisted with organizing and formatting documented changes.                           | Established business decisions, approved modifications and project development priorities.             |
+| `docs/DEMO.md`           | 25%  | 75%     | Assisted with organizing the demonstration plan and suggesting relevant questions.    | Established project demonstration requirements and intended functionality to showcase.                 |
+| `docs/DEPLOY.md`         | 35%  | 65%     | Assisted with drafting technical deployment and configuration instructions.           | Established hosting requirements and intended deployment environment.                                  |
+| `docs/ERD.md`            | 35%  | 65%     | Assisted with ERD syntax, relationship representation and data dictionary formatting. | Identified business entities, information requirements and relevant business relationships.            |
+| `docs/FLOWCHARTS.md`     | 25%  | 75%     | Assisted with converting business workflows into structured technical diagrams.       | Established original business processes, customer journeys and system workflow requirements.           |
+| `docs/SECURITY.md`       | 35%  | 65%     | Assisted with technical security explanations and threat documentation.               | Established security requirements, confidentiality expectations and project constraints.               |
+| `docs/TEST-RESULTS.md`   | 45%  | 55%     | Assisted with generating and organizing automated test results.                       | Established test objectives and retained responsibility for reviewing and validating outcomes.         |
+| `docs/WALKTHROUGH.md`    | 35%  | 65%     | Assisted with technical explanations and documentation of file relationships.         | Established project requirements, intended functionality and business context.                         |
+
+## **9. Configuration and security files**
+
+| File                  | AI % | Human % | AI-assisted sections and why and implications                                     | Human-owned sections and why                                                         |
+| --------------------- | ---- | ------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| `.gitignore`          | 45%  | 55%     | Assisted with exclusion rules for credentials, logs and sensitive files.          | Established project confidentiality and information protection requirements.         |
+| `.htaccess`           | 45%  | 55%     | Assisted with root directory access restrictions to improve application security. | Established hosting security and authorized access requirements.                     |
+| `app/.htaccess`       | 45%  | 55%     | Assisted with blocking direct public access to backend application files.         | Established backend confidentiality requirements.                                    |
+| `database/.htaccess`  | 45%  | 55%     | Assisted with database directory protection to prevent unauthorized access.       | Established database confidentiality and information protection requirements.        |
+| `docs/.htaccess`      | 45%  | 55%     | Assisted with restricting access to internal documentation.                       | Defined which project documentation should remain private.                           |
+| `public/.htaccess`    | 45%  | 55%     | Assisted with routing and public directory security rules.                        | Established website hosting, accessibility and public page requirements.             |
+| `public/.user.ini`    | 45%  | 55%     | Assisted with PHP runtime configuration to support application operation.         | Established hosting and application environment requirements.                        |
+| `storage/.htaccess`   | 45%  | 55%     | Assisted with private storage protection and access restrictions.                 | Established confidentiality requirements for stored files and sensitive information. |
+| `templates/.htaccess` | 45%  | 55%     | Assisted with preventing unauthorized direct access to template files.            | Established application security and internal file protection requirements.          |
+| `tests/.htaccess`     | 45%  | 55%     | Assisted with blocking public access to testing files.                            | Established testing isolation and confidentiality requirements.                      |
+| `tools/.htaccess`     | 45%  | 55%     | Assisted with restricting access to administrative maintenance scripts.           | Established administrative security and authorized maintenance requirements.         |
+
+## **10. Images, branding and external assets**
+
+These assets are assessed separately because original photography, branding and content provision differ from software development. Third-party assets are not classified as independently developed human work.
+
+| File                                        | AI %       | Human %    | AI-assisted sections and why and implications                              | Human-owned sections and why                                                      |
+| ------------------------------------------- | ---------- | ---------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `public/assets/selhomes-round.webp`         | 0%\*       | 100%\*     | Possible image conversion and optimization were previously identified.     | Original SELHOMES logo, brand identity and selection of the circular logo.        |
+| `public/assets/favicon.png`                 | 0%\*       | 100%\*     | Possible assistance with icon resizing and formatting.                     | Original brand identity and selection of the website icon.                        |
+| `public/assets/apple-touch-icon.png`        | 0%\*       | 100%\*     | Possible assistance with image formatting for device compatibility.        | Original SELHOMES branding and icon selection.                                    |
+| `app/watermark.png`                         | 5%         | 95%        | Assisted with watermark preparation and image processing.                  | Original branding and watermark requirements to protect property photographs.     |
+| `public/assets/about.jpg`                   | Unverified | Unverified | AI involvement cannot be established from the available information.       | Image selection and original source require confirmation.                         |
+| `public/assets/hero.jpg`                    | Unverified | Unverified | AI involvement cannot be established from the available information.       | Image selection and original source require confirmation.                         |
+| `adenta-apartments-01.jpg` to `07.jpg`      | 0%         | 100%       | No AI generation was declared for these photographs.                       | Authentic property photographs supplied by SELHOMES to represent actual listings. |
+| `adenta-luxury-0-4-acre-01.jpg` to `04.jpg` | 0%         | 100%       | No AI generation was declared.                                             | Authentic property photographs supplied by SELHOMES.                              |
+| `borteyman-pool-house-01.jpg` to `06.jpg`   | 0%         | 100%       | No AI generation was declared.                                             | Authentic property photographs supplied by SELHOMES.                              |
+| `oyarifa-executive-01.jpg` to `10.jpg`      | 0%         | 100%       | No AI generation was declared.                                             | Authentic property photographs supplied by SELHOMES.                              |
+| `sold-contemporary-01.jpg`                  | 0%\*       | 100%\*     | Minor cropping and image preparation assistance was previously identified. | Original business marketing photograph and property presentation.                 |
+| `sold-townhouse-01.jpg`                     | 0%\*       | 100%\*     | Minor cropping and image preparation assistance was previously identified. | Original business marketing photograph and property presentation.                 |
+| `docs/screenshots/` (13 files)              | Unverified | Unverified | Screenshots may have been captured using automated tools.                  | Website presentation and demonstration content.                                   |
+| `public/assets/fonts/` (12 files)           | N/A        | N/A        | No original AI development attributed.                                     | Third-party fonts and licence files selected for website presentation.            |
+
+\\\* A mathematically adjusted 0% AI figure does not establish that no AI assistance occurred. These entries should be corrected before submission wherever AI involvement is confirmed.
+
+## **11. Overall contribution assessment**
+
+The overall calculation considers the 110 source code, configuration, database, testing and documentation files covered in Sections 1–9. Photographs, third-party fonts and external visual assets are excluded to avoid giving individual images the same weight as complex application files.
+
+| Contribution       | Original estimate | Adjusted estimate |
+| ------------------ | ----------------- | ----------------- |
+| AI contribution    | 60%               | 35%               |
+| Human contribution | 40%               | 65%               |
+| **Total**          | **100%**          | **100%**          |

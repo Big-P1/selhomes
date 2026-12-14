@@ -1,0 +1,10 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 35%, Human 65%.
+# AI-assisted sections, reasons and implications: Assisted with search engine crawling instructions.
+# Human contribution (as reported): Determined which website sections should be publicly accessible or restricted.
+User-agent: *
+Disallow: /admin/
+Disallow: /login.php
+Disallow: /image.php
+Disallow: /thanks.php
+Disallow: /saved.php
+# robots.txt is a crawler hint, not security. Access control is enforced in PHP.

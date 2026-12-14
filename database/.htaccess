@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with database directory protection to prevent unauthorized access.
+# Human contribution (as reported): Established database confidentiality and information protection requirements.
+# Never serve this folder over the web.
+Require all denied

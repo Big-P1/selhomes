@@ -1,0 +1,19 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with exclusion rules for credentials, logs and sensitive files.
+# Human contribution (as reported): Established project confidentiality and information protection requirements.
+# SELHOMES — never commit secrets, uploads, logs or backups.
+config.local.php
+tests/config.test.php
+tests/.storage/
+storage/*
+!storage/.htaccess
+.env
+*.log
+*.sql.gz
+*.enc
+.DS_Store
+Thumbs.db
+
+fix-categories.ps1
+setup-github.ps1
+push.bat

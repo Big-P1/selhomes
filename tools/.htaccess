@@ -1,0 +1,5 @@
+# AI contribution declaration (supplied estimate; not independently verified): AI 45%, Human 55%.
+# AI-assisted sections, reasons and implications: Assisted with restricting access to administrative maintenance scripts.
+# Human contribution (as reported): Established administrative security and authorized maintenance requirements.
+# Never serve this folder over the web.
+Require all denied
